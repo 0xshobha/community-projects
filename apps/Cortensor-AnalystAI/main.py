@@ -1,5 +1,3 @@
-import utils.transport
-import utils.session
 # Contoh sumber data
 PRICE_SOURCE = "CoinGecko API"
 MARKET_CAP_SOURCE = "CoinGecko API"
